@@ -1,38 +1,118 @@
-.App {
+h1{
+ color: #3E8989;
   text-align: center;
+  font-weight: 600;
+  font-size: 40px;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.header-img {
   display: flex;
-  flex-direction: column;
+  justify-content: space-evenly;
+ 
+  margin-top: 20px;
+ 
+}
+.header{
+  max-width: 1200px;
+  margin: 0 auto;
+}
+p{
+  margin-left: 20px;
+  font-size: 18px;
+  width: 520px;
+}
+
+h2{
+  color: #3E8989;
+  text-align: center;
+  font-weight: 600;
+  font-size: 39px;
+}
+.catalog-list{
+  display: flex;
+  justify-content: space-evenly;
+  text-align: center;
+  max-width: 1200px;
+
+  margin: 0 auto;
+  
+  
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+}
+.catalog-img{
+  max-width: 100%;
+  width: 240px;
+  background-color: #EFEFEF ;
+  transition: 500ms;
+  height: 300px;
+  object-fit: contain;
+  display: block;
+  
+}
+.catalog-img:hover{
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+h3{
+  transition: 500ms;
+}
+h3:hover{
+  color: red;
+
 }
 
-.App-link {
-  color: #61dafb;
+@media (max-width: 1130px) {
+  .header-img {
+    flex-direction: column;
+    align-items: center;
+  }
+  .catalog-list {
+    flex-direction: column;
+    align-items: center;
+  }
+  .catalog-img {
+    width: 100%;
+    max-width: 300px;
+  }
+  
 }
+@media (max-width: 698px) {
+ p{
+  font-size: 15px;
+  width: 440px;
+ }
+ .App-logo {
+  width: 450px;
+  
+  
+}
+}
+@media (max-width: 472px) {
+  p{
+   font-size: 11px;
+   width: 420px
+  }
+  .App-logo {
+   width: 400px;
+   
+   
+ }
+ }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+ @media (max-width: 449px) {
+  p{
+   font-size: 10px;
+   width: 360px
   }
-  to {
-    transform: rotate(360deg);
-  }
-}
+  .App-logo {
+   width: 350px;
+   
+   
+ }
+ h1, h2{
+  font-size: 18px;
+ }
+ .catalog-img{
+  max-width: 250px;
+ }
+ }
+
